@@ -1,0 +1,1 @@
+Coletânea de exercícios realizados na disciplina Estrutura de Dados e Algoritmos no Instituto Federal de Ciência, Tecnologia e Inovação do Sertão Pernambucano (IFSertaoPE)
